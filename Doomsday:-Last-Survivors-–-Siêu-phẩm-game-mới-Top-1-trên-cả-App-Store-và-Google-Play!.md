@@ -1,0 +1,3 @@
+Hiện trò chơi đã có sẵn trên nhiều nền tảng, bao gồm Android, iOS và cả PC, hứa hẹn mang đến cho người chơi trải nghiệm cảm giác thủ tháp hồi hộp và những trận chiến đấu chiến lược trong thời gian gay cấn!
+Sau khi ra mắt tại Việt Nam, Doomsday: Last Survivors đã được vinh danh tại vị trí Top 1 trên bảng xếp hạng của cả App Store và Google Play. Doomsday: Last Survivors đã chinh phục hàng triệu người chơi trên toàn thế giới.
+[https://en.tudienngonngukyhieu.com/doomsday-last-survivors-sieu-pham-game-moi-top-1-tren-ca-app-store-va-google-play/](https://en.tudienngonngukyhieu.com/doomsday-last-survivors-sieu-pham-game-moi-top-1-tren-ca-app-store-va-google-play/)
