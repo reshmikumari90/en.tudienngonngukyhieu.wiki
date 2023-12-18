@@ -1,0 +1,3 @@
+Doomsday: Last Survivors là một trong những trò chơi chiến lược sinh tồn trực tuyến hấp dẫn người chơi. Hiện trò chơi đã có sẵn trên nhiều nền tảng, bao gồm Android, iOS và cả PC.
+Sau khi ra mắt tại Việt Nam, Doomsday: Last Survivors nhanh chóng đứng top đầu trên bảng xếp hạng của cả App Store và Google Play. Doomsday: Last Survivors được nhiều người chơi đánh giá là một trò chơi xuất sắc với đồ họa tuyệt đẹp, gameplay độc đáo và nhiều tính năng hấp dẫn.
+[https://en.tudienngonngukyhieu.com/doomsday-last-survivors-game-moi-dung-top-dau-tren-app-store-google-play/](https://en.tudienngonngukyhieu.com/doomsday-last-survivors-game-moi-dung-top-dau-tren-app-store-google-play/)
