@@ -1,0 +1,2 @@
+There are an absolute ton of gacha games on mobile. In fact, it might well be the biggest genre on iOS and Android, with games featuring enormous franchises from Marvel, Disney, Star Wars, and more. With so many options to choose from, it can be difficult to know where to start; particularly for those that haven’t played a gacha game before.
+[https://en.tudienngonngukyhieu.com/the-best-gacha-games-2023/](https://en.tudienngonngukyhieu.com/the-best-gacha-games-2023/)
