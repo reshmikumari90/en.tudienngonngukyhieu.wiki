@@ -1,0 +1,2 @@
+Sự kiện Save & Sound 2023: Giải pháp giúp tối ưu chi phí và tăng trưởng doanh số trong ngành Game và App được tổ chức bởi Omega Martech với các nhà tài trợ Airbridge, Moloco, Yandex Ads ngày 20/09/2023 vừa qua đã diễn ra thành công và nhận về những phản hồi tích cực.
+[https://en.tudienngonngukyhieu.com/recap-su-kien-save-sound-2023-danh-cho-nganh-game-app-dien-ra-thanh-cong-tot-dep/](https://en.tudienngonngukyhieu.com/recap-su-kien-save-sound-2023-danh-cho-nganh-game-app-dien-ra-thanh-cong-tot-dep/)
