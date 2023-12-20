@@ -1,0 +1,3 @@
+Ngoài ra, chơi game còn có thể mang lại cách để mọi người tương tác với nhau – một cộng đồng ảo – khi họ cùng nhau hoàn thành các nhiệm vụ chung.
+Nhiều nghiên cứu cho thấy việc chơi game mang lại một số lợi ích về nhận thức, chẳng hạn như cải thiện khả năng suy luận về không gian. Cuối cùng, trò chơi điện tử có thể giúp thanh thiếu niên mắc chứng tăng động giảm chú ý (ADHD) cải thiện kỹ năng tư duy …
+[https://en.tudienngonngukyhieu.com/giup-con-tre-choi-game-an-toan/](https://en.tudienngonngukyhieu.com/giup-con-tre-choi-game-an-toan/)
