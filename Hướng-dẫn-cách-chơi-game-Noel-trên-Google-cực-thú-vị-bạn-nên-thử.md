@@ -1,0 +1,4 @@
+Để trải nghiệm game Noel trên Google, bạn thực hiện theo các bước đơn giản sau:
+Bước 1: Trước tiên, bạn hãy truy cập vào ngay trang chính của Google. Tại ô tìm kiếm của Google, bạn hãy bắt đầu tìm cho mình những từ khóa liên quan đến giáng sinh, ví dụ như “ Noel”.
+Bước 2: Sau khi đã có kết quả tìm kiếm thì ở ngay phía bên phải của Lễ Giáng Sinh sẽ có một hộp quà, bạn hãy nhấn vào nó nhé. Lúc này, sẽ có một khinh khí cầu bay lên và chở theo một ông già Noel, đợi một xíu để ông già Noel bay lên xong thì bạn sẽ tham gia vào các trò chơi của Google.
+[https://en.tudienngonngukyhieu.com/huong-dan-cach-choi-game-noel-tren-google-cuc-thu-vi-ban-nen-thu/](https://en.tudienngonngukyhieu.com/huong-dan-cach-choi-game-noel-tren-google-cuc-thu-vi-ban-nen-thu/)
