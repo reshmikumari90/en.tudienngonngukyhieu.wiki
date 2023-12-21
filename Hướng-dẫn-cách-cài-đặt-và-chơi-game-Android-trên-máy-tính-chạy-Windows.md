@@ -1,0 +1,3 @@
+Nền tảng di động Android của Google nổi bật với kho game khổng lồ, trong đó có nhiều tựa game được đánh giá rất cao về cách chơi, nội dung hay đồ họa.
+Trong trường hợp bạn muốn tận dụng kho game này để thư giãn, giải trí trong lúc rảnh rỗi, phần mềm mang tên gọi Google Play Games sẽ cho phép bạn cài đặt và chơi game Android trực tiếp trên máy tính của mình.
+[https://en.tudienngonngukyhieu.com/huong-dan-cach-cai-dat-va-choi-game-android-tren-may-tinh-chay-windows/](https://en.tudienngonngukyhieu.com/huong-dan-cach-cai-dat-va-choi-game-android-tren-may-tinh-chay-windows/)
