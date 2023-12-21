@@ -1,0 +1,3 @@
+Một tin vui với cộng đồng game thủ nói chung và những người yêu thích Call of Duty nói riêng. Trong dịp cuối tuần này, Call of Duty: Modern Warfare III đang được mở cửa miễn phí trên nền tảng Steam.
+Trong sự kiện lần này, game thủ sẽ được chơi miễn phí 2 chế độ cực kỳ hấp dẫn. Đó là chế độ Multiplayer (nhiều người chơi) và Zombies (bắn súng, sinh tồn, chiến đấu với zombies). Đây đều là những chế độ rất hay và được nhiều người yêu thích trong Call of Duty.
+[https://en.tudienngonngukyhieu.com/modern-warfare-iii-dang-mo-cua-mien-phi-cuoi-tuan-tren-steam/](https://en.tudienngonngukyhieu.com/modern-warfare-iii-dang-mo-cua-mien-phi-cuoi-tuan-tren-steam/)
