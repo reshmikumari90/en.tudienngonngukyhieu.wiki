@@ -1,0 +1,3 @@
+Trong suy nghĩ của phần đông xã hội, game không phải là thứ gì hay ho để học hỏi. Riêng tôi không cấm mà còn hướng dẫn con chơi game.
+Tôi là dân ngoại đạo về game, nhưng nhờ dạy con mà tôi tiếp cận với game từ khía cạnh giáo dục, sau đó là mở mang kiến thức và rèn luyện kỹ năng. Phải công nhận rất nhiều loại game hiện nay đáp ứng được những nhu cầu chính đáng của người chơi.
+[https://en.tudienngonngukyhieu.com/toi-nhan-ra-game-khong-vo-bo-tu-luc-de-con-choi/](https://en.tudienngonngukyhieu.com/toi-nhan-ra-game-khong-vo-bo-tu-luc-de-con-choi/)
